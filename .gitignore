@@ -221,3 +221,6 @@ __marimo__/
 # Telegram secrets
 .env
 *.session
+.env
+*.session
+*.session-journal
