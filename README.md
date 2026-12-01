@@ -20,7 +20,7 @@ Status key: **verified** = opened in the public web preview (t.me/s/...) and rea
 - Left, antagonists, red-brown: @radioondarossa, @NO41bis, @rossobruni
 
 ### Tier C: news aggregators (to evaluate, they relay news and are not protest voices)
-- @ultimora24, @tutti_i_fatti, @ansagram, @imolaoggi, @cobarnews
+- @ultimora24, @tutti_i_fatti, @ansagram, @imolaoggi, @cobarnews, @AletheiaOSINT
 
 ## Limits and ethics
 - Public channels only. Private or invite-only chats, Signal and Instagram are out of scope (no ethical approval, minors involved).
