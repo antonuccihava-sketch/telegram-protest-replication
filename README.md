@@ -1,11 +1,6 @@
 # telegram-protest-replication
 
 ## Seed channels (provisional)
-- @STOPRIARMO
-- @protestamodena
-# telegram-protest-replication
-
-## Seed channels (provisional)
 
 Status key: **verified** = opened in the public web preview (t.me/s/...) and read; **to verify** = not checked yet.
 
@@ -26,3 +21,25 @@ Status key: **verified** = opened in the public web preview (t.me/s/...) and rea
 - Public channels only. Private or invite-only chats, Signal and Instagram are out of scope (no ethical approval, minors involved).
 - Store the text and the date of posts, never the names of commenters.
 - Subscriber numbers change: always note the date they were read.
+
+## Method (what I did and why)
+
+1. **Seeds.** Tier A channels (mobilisation), plus NO41bis as a strong seed because it forwards many posts from other channels.
+2. **Snowball.** I counted which channels NO41bis forwards from (`data/snowball-round1-NO41bis.csv`). Rule: keep the 5 most forwarded channels: ilrovescio, AAAAAnafem, telos_saronno, materialepiroclastico, interkiezionale. Tie for 5th place: interkiezionale and zardins both had 6 forwards. The choice is arbitrary; I kept interkiezionale.
+3. **Date window.** All channels are downloaded for the same dates, 30 Oct to 27 Nov 2026, so they can be compared. (The last 200 posts of each channel covered different periods.)
+4. **Lexicon.** 10 Italian words (`lexicon/protest-lexicon-it.txt`): corteo, manifestazione, presidio, sciopero, blocco, piazza, polizia, antifascista, repressione, occupazione.
+5. **Measure.** For each day and channel: the share of posts that contain at least one lexicon word.
+
+## Limits
+
+- piazzepiene has only 1 post in the window, so it cannot be interpreted.
+- MappaDellaRivolta mostly posts an automatic strike calendar, which inflates the word "sciopero".
+- interkiezionale never uses the 10 words (0%), so the lexicon may not fit its language.
+- Small sample, 10 words, one snowball round only.
+- Public channels only. I store only text, date and link of posts.
+
+## How to run
+
+1. Install: `pip install telethon pandas matplotlib`
+2. Create a file `.env` with `TG_API_ID` and `TG_API_HASH` (your own values from my.telegram.org). Never upload this file.
+3. Open `protest-analysis.ipynb` and run the cells from top to bottom.
