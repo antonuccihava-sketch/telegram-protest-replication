@@ -43,3 +43,6 @@ Status key: **verified** = opened in the public web preview (t.me/s/...) and rea
 1. Install: `pip install telethon pandas matplotlib`
 2. Create a file `.env` with `TG_API_ID` and `TG_API_HASH` (your own values from my.telegram.org). Never upload this file.
 3. Open `protest-analysis.ipynb` and run the cells from top to bottom.
+## Snowball round 2
+
+I repeated the forward count on the posts of the 5 channels from round 1 (30 Oct to 27 Nov 2026). The table is saved in `data/snowball-round2-from-top5.csv`. The most forwarded new channels were brughiere (13), r94infochannel (12), eventiincombenti1312 (7), potsedrugstore (5) and tuttosquatmilano (4). I did not add them: I kept the 5 channels from round 1 to keep the sample small and the project finishable. I have not checked what these channels publish. This is a limit: a full replication would add them, after checking that they are public and on topic.
