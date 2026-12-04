@@ -46,3 +46,11 @@ Status key: **verified** = opened in the public web preview (t.me/s/...) and rea
 ## Snowball round 2
 
 I repeated the forward count on the posts of the 5 channels from round 1 (30 Oct to 27 Nov 2026). The table is saved in `data/snowball-round2-from-top5.csv`. The most forwarded new channels were brughiere (13), r94infochannel (12), eventiincombenti1312 (7), potsedrugstore (5) and tuttosquatmilano (4). I did not add them: I kept the 5 channels from round 1 to keep the sample small and the project finishable. I have not checked what these channels publish. This is a limit: a full replication would add them, after checking that they are public and on topic.
+
+## Lexicon check
+
+The main plot uses 10 Italian words. The channel interkiezionale scored 0% with them. I read its posts: they are in English and German, and some are empty (only media). So the 0% is a language limit, not "no protest".
+
+As a check, I added 8 English and German words (protest, strike, rally, solidarity, demonstration, kundgebung, streik, polizei). I left out "demo" because it also matches "democracy". With these 18 words, interkiezionale goes from 0% to 23%. The other channels change by about 2 points at most.
+
+The plots in this project still use the 10 Italian words. This is a limit: a full replication would check the lexicon for every language in the sample.
